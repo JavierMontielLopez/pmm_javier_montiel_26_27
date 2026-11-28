@@ -1,4 +1,8 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Agregamos esta línea para que nuestra app pueda acceder a internet 
+    y que el apk generado pueda descargar de internet fotos, estilos de texto, etc.
+    -->
+    <uses-permission android:name="android.permission.INTERNET" />
     <application
         android:label="aplicacion_flutter_javier_montiel"
         android:name="${applicationName}"

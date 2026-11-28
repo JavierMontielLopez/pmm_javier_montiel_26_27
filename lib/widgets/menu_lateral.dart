@@ -1,4 +1,5 @@
 // Importamos todas las pantallas necesarias para poder hacer el menú lateral
+import 'package:aplicacion_prueba/screens/home_screen.dart';
 import 'package:aplicacion_prueba/screens/pantalla_clic.dart';
 import 'package:aplicacion_prueba/screens/pantalla_disenio_responsive.dart';
 import 'package:aplicacion_prueba/screens/pantalla_nombre_github.dart';
@@ -30,6 +31,17 @@ class MenuLateral extends StatelessWidget {
               backgroundColor: Colors.white,
               child: Icon(Icons.person, size: 40, color: Colors.indigo),
             ),
+          ),
+          ListTile(
+            leading: const Icon(Icons.home),
+            title: Text('Inicio', style: GoogleFonts.abel()),
+            onTap: () {
+              Navigator.pop(context);
+              Navigator.push(
+                context,
+                MaterialPageRoute(builder: (context) => const HomeScreen()),
+              );
+            },
           ),
           ListTile(
             leading: const Icon(Icons.text_fields),

@@ -1,5 +1,5 @@
+import 'package:aplicacion_prueba/widgets/menu_lateral.dart';
 import 'package:flutter/material.dart';
-import 'package:google_fonts/google_fonts.dart';
 
 class Pantalla5IconosFila extends StatelessWidget {
   const Pantalla5IconosFila({super.key});
@@ -7,13 +7,8 @@ class Pantalla5IconosFila extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        title: Text(
-          '5 Iconos Fila',
-          style: GoogleFonts.abel(color: Colors.white),
-        ),
-        backgroundColor: Color.fromARGB(255, 102, 80, 164),
-      ),
+      drawer: const MenuLateral(),
+      appBar: AppBar(title: const Text('5 Iconos Fila')),
       body: Center(
         child: Row(
           mainAxisAlignment: MainAxisAlignment.spaceEvenly,

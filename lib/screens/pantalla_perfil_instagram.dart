@@ -1,3 +1,4 @@
+import 'package:aplicacion_prueba/widgets/menu_lateral.dart';
 import 'package:flutter/material.dart';
 
 // Importamos todos los widgets que hemos creado en archivos separados
@@ -14,10 +15,12 @@ class PantallaPerfilInstagram extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      drawer: const MenuLateral(),
       backgroundColor: Colors.white,
       // AppBar con el nombre de usuario y los iconos
       appBar: AppBar(
         backgroundColor: Colors.white,
+        iconTheme: const IconThemeData(color: Colors.black),
         elevation: 0,
         title: const Row(
           children: [

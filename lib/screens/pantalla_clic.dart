@@ -1,3 +1,4 @@
+import 'package:aplicacion_prueba/widgets/menu_lateral.dart';
 import 'package:flutter/material.dart';
 
 class PantallaContador extends StatefulWidget {
@@ -35,12 +36,14 @@ class _PantallaContadorState extends State<PantallaContador> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      drawer: const MenuLateral(),
       appBar: AppBar(
         title: const Text(
           'Contador Mejorado',
           style: TextStyle(color: Colors.white),
         ),
         backgroundColor: const Color.fromARGB(255, 102, 80, 164),
+        iconTheme: const IconThemeData(color: Colors.white),
       ),
       body: Center(
         child: Column(

@@ -1,3 +1,4 @@
+import 'package:aplicacion_prueba/widgets/menu_lateral.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 
@@ -7,12 +8,14 @@ class Pantalla5ImagenesColuma extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      drawer: const MenuLateral(),
       appBar: AppBar(
         title: Text(
           '5 Imágenes Columna',
           style: GoogleFonts.abel(color: Colors.white),
         ),
         backgroundColor: Color.fromARGB(255, 102, 80, 164),
+        iconTheme: const IconThemeData(color: Colors.white),
       ),
       body: Center(
         child: Column(

@@ -1,3 +1,4 @@
+import 'package:aplicacion_prueba/widgets/menu_lateral.dart';
 import 'package:flutter/material.dart';
 
 class PantallaDisenioResponsive extends StatelessWidget {
@@ -6,9 +7,11 @@ class PantallaDisenioResponsive extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      drawer: const MenuLateral(),
       appBar: AppBar(
         title: const Text("Diseño Responsive"),
         backgroundColor: Colors.blue,
+        iconTheme: const IconThemeData(color: Colors.white),
       ),
       body: SingleChildScrollView(
         child: Column(
