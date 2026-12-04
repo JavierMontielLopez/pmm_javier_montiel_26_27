@@ -1,7 +1,9 @@
 // Importamos todas las pantallas necesarias para poder hacer el menú lateral
 import 'package:aplicacion_prueba/screens/home_screen.dart';
 import 'package:aplicacion_prueba/screens/pantalla_clic.dart';
+import 'package:aplicacion_prueba/screens/pantalla_color_aleatorio.dart';
 import 'package:aplicacion_prueba/screens/pantalla_disenio_responsive.dart';
+import 'package:aplicacion_prueba/screens/pantalla_juego_toques.dart';
 import 'package:aplicacion_prueba/screens/pantalla_nombre_github.dart';
 import 'package:aplicacion_prueba/screens/pantalla_foto_nombre.dart';
 import 'package:aplicacion_prueba/screens/pantalla_3fotos_columna.dart';
@@ -204,6 +206,32 @@ class MenuLateral extends StatelessWidget {
                 context,
                 MaterialPageRoute(
                   builder: (context) => const PantallaPerfilInstagram(),
+                ),
+              );
+            },
+          ),
+          ListTile(
+            leading: const Icon(Icons.color_lens_outlined),
+            title: Text('Colores Aleatorios', style: GoogleFonts.abel()),
+            onTap: () {
+              Navigator.pop(context);
+              Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (context) => const PantallaColoresAleatorios(),
+                ),
+              );
+            },
+          ),
+          ListTile(
+            leading: const Icon(Icons.gamepad),
+            title: Text('Juego Clic', style: GoogleFonts.abel()),
+            onTap: () {
+              Navigator.pop(context);
+              Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (context) => const PantallaJuegoToques(),
                 ),
               );
             },
